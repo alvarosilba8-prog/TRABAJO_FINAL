@@ -1,0 +1,7 @@
+C:\Users\Alvaro\source\repos\TRABAJOFINAL\TRABAJOFINAL\bin\Debug\TRABAJOFINAL.exe.config
+C:\Users\Alvaro\source\repos\TRABAJOFINAL\TRABAJOFINAL\bin\Debug\TRABAJOFINAL.exe
+C:\Users\Alvaro\source\repos\TRABAJOFINAL\TRABAJOFINAL\bin\Debug\TRABAJOFINAL.pdb
+C:\Users\Alvaro\source\repos\TRABAJOFINAL\TRABAJOFINAL\obj\Debug\TRABAJOFINAL.csproj.AssemblyReference.cache
+C:\Users\Alvaro\source\repos\TRABAJOFINAL\TRABAJOFINAL\obj\Debug\TRABAJOFINAL.csproj.CoreCompileInputs.cache
+C:\Users\Alvaro\source\repos\TRABAJOFINAL\TRABAJOFINAL\obj\Debug\TRABAJOFINAL.exe
+C:\Users\Alvaro\source\repos\TRABAJOFINAL\TRABAJOFINAL\obj\Debug\TRABAJOFINAL.pdb
